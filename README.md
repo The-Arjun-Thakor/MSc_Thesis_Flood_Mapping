@@ -57,6 +57,14 @@ The data is not in this repository. It is kept on a separate drive in three fold
 | 7 | `14_download_ems.py` | EMS delineation packages |
 | 8 | `15_download_worldcover.py` | ESA WorldCover tiles |
 
+### Main study: labels and summary
+
+| Step | File | What it does |
+|---|---|---|
+| 1 | `16_flood_mechanism.py` | Flood mechanism per event: HANZE v3.0.1, otherwise the author's label from `flood_mechanism_fallback.csv` -> `Results/main_flood_mechanism.csv` |
+| 2 | `17_summary_tables.py` | Summary tables for Q1-Q4 per AOI, event, flood mechanism and wind label -> `Results/main_summary_*.csv` |
+| 3 | `18_ems_polarisation.py` | EMS polarisation label per AOI (VV, VH or unknown), read from the EMS packages -> `Results/main_ems_polarisation.csv` (needs `pip install pypdf`) |
+
 The analysis scripts 01-07 run for the pilot without options, and for the main study with `--all`
 (or `--event EMSRxxx --aoi AOIyy` for one AOI). Main-study tables are `Results/main_<name>.csv`.
 
