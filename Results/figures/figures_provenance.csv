@@ -1,0 +1,6 @@
+figure,inputs,git_commit,run_utc
+fig6_1_iou_per_pair.png,main_summary_per_aoi.csv,21cf49ce0d,2026-12-10T14:18:36Z
+fig6_2_iou_wind.png,main_summary_per_aoi.csv,21cf49ce0d,2026-12-10T14:18:36Z
+fig6_3_q2_labels.png,main_summary_Q2_groups.csv,21cf49ce0d,2026-12-10T14:18:36Z
+fig6_4_q3.png,main_Q3_gap_overlap.csv,21cf49ce0d,2026-12-10T14:18:36Z
+fig6_5_q4.png,main_summary_per_aoi.csv,21cf49ce0d,2026-12-10T14:18:36Z
